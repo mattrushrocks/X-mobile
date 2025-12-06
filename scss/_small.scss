@@ -1,157 +1,183 @@
-/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS.  */
+/* Prevent adjustments of font size after orientation changes.  */
 html {
-    -webkit-text-size-adjust: 100%;
-    -ms-text-size-adjust: 100%;
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  height: 100%;
 }
 
-/*  Apply a natural box layout model to all elements  */
+/*---- apply a natural box layout model to all elements -------*/
 * {
-    -moz-box-sizing: border-box;
-    -webkit-box-sizing: border-box;
-    box-sizing: border-box;
-} // end all elements
-
-
-/* --------------------------- BODY --------------------------- */
-body {
-    font-family: $defaultFont;
-    font-weight: $lightWeight;
-    min-width: 320px;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
 }
 
+body {
+  height: 100%;
+  font-family: $defaultFont; // e.g., "Barlow", sans-serif for modern retail
+  font-weight: $normalWeight;
+  color: $fontColor;
+  background-color: #f9f9fb; // light neutral background for store feel
+}
 
 /* --------------------------- HEADER --------------------------- */
-#headerWrapper {border-bottom: 1px solid $greyColor;}
+#headerWrapper {
+  background: #ffffff; // clean white header
+  color: $secondaryColor;
+  border-bottom: 2px solid #e0e0e0; // subtle divider
+}
+
 header {
-    display: grid;
-    grid-template-columns: 75px auto 44px;
-    column-gap: $gutter;
-    align-items: center; //vertically
-    padding: .5rem $gutter;
-    span {
-        font-size: 1.6rem;
-        font-weight: $lightWeight;
-        color: $secondaryColor;
-    }
-} // end header
+  display: flex;
+  align-items: flex-end;
+  justify-content: left;
+  padding: 1rem $gutter;
+  gap: 8px;
 
-
-/* --------------------------- NAVIGATION STUFF GOES HERE --------------------------- */
-#primaryNav button::before{
-    content: "\2630";
+  h1 {
+    margin: auto 0;
+    text-align: left;
+    font-size: 1.6rem;
+    font-weight: 700;
+    font-family: "Pacifico", cursive; // logo-style font
+    font-style: normal;
+    color: #6a4bc9; // purple brand color for phone store
+  }
 }
-#primaryNav button{
+
+/* --------------------------- NAVIGATION --------------------------- */
+#navWrapper {
+  background-color: #4f35a8; // deep purple nav bar
+}
+
+nav {
+  button {
+    padding: .5rem;
+    background: transparent;
     border: none;
-    background: none;
-    font-size: 2rem;
-    padding: 0;
-    width: 44px;
-    height: 44px;
-  
-    cursor: pointer;
-}
-#primaryNav ul{
-    position: absolute;
-    right: $gutter;
-    width: 200px;
-    background-color: #fff;
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    box-shadow: 0 0 10px #aaa;
-    text-align: right;
+    font-size: 1.5rem;
+    color: #ffffff;
+  }
+
+  ul {
     display: none;
-    li a{
-        color: $primaryColor;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    border-top: solid 1px rgba(255,255,255,0.3);
+
+    li {
+      border-bottom: solid 1px rgba(255,255,255,0.3);
+
+      a {
         display: block;
-        padding: .75rem $gutter;
+        padding: 0.75rem;
+        color: #ffffff;
+        text-align: center;
         text-decoration: none;
+        font-weight: 500;
+
+        &:hover {
+          background-color: darken(#4f35a8, 6%);
+          color: #b983ff; // lilac accent on hover
+        }
+      }
     }
-    li.active a{
-        background-color: $secondaryColor;
-        color: #fff;
-        font-weight: $normalWeight;
+
+    li.active a {
+      background-color: #6a4bc9; // highlight active page
+      color: #ffffff;
     }
-    li:hover a{
-        text-decoration: underline 4px $accentColor;
-    }
-}
-#primaryNav button.open::before{
-    content: "\2715";
-}
-#primaryNav ul.open{
+  }
+
+  ul.open {
     display: block;
+  }
 }
 
 /* --------------------------- MAIN --------------------------- */
-main {
-    h1 {
-        padding: 1rem $gutter.5rem $gutter;
-        font-size: 1.5rem;
-        color: $secondaryColor;
-        font-weight: $lightWeight
-    }
-    p {
-        padding: .5rem $gutter;
-        color: #333;
-        line-height: $leading;
-    }
-}// end main
+main img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px; // product images with rounded corners
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
 
-//create the for loop
+// styling the rows
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 1rem 0;
+  padding: 0 8px;
+}
+
+// styling the columns
+.column {
+  padding: 0 8px;
+  margin: 8px 0;
+}
+
+// create the for loop
 @for $i from 1 through 12 {
-    $w: calc($i/12) * 100%;
-    .small-#{$i} {flex-basis: $w;}
-}
-main img{
-    width: 100%;
-    height: auto;
-}
-.row{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    margin: 1rem 0;
-    padding: 0 8px;
-
+  $w: calc($i / 12) * 100%;
+  .small-#{$i} { flex-basis: $w; }
 }
 
-.column{
-    padding: 0 8px;
-    margin: 8px 0;
+.line, .round, .fill, .shadow {
+  padding: 8px 8px;
 }
-.fillcolor{
-    background-color: $secondaryColor;
-    margin: 0 $gutter $gutter $gutter;
-    p{color: white;}}
-    .line, .round, .fill, .shadow, .fillcolor{
-        padding: 8px 8px;
-    }
-    .line{
-        border: 1px #bbb solid;
-    }
-    .round{
-        border-radius: 9px;
-    }
-    .fill{
-        background-color: #eee;
-    }
-    .shadow{
-        box-shadow: 0 0 10px #bbb;
-    }
+
+.line {
+  border: 1px solid #d0d0d0;
+}
+
+.round {
+  border-radius: 9px;
+}
+
+.fill {
+  background-color: #6a4bc9; // purple accent fill for promo rows
+  color: #ffffff;
+}
+
+.shadow {
+  box-shadow: 0 0 10px rgba(106,75,201,0.25);
+}
+
+.left {
+  justify-content: left;
+}
+
+.center {
+  margin: auto;
+  align-items: center;
+}
+
 /* --------------------------- FOOTER --------------------------- */
 #footerWrapper {
-    background-color: $primaryColor;
-    text-align: center;
-} // end footer wrapper
+  background-color: #4f35a8; // deep purple footer
+  color: #ffffff;
+}
 
 footer {
-    font-size: .85rem;
-    padding: 1rem $gutter;
-    color: $greyColor;
+  padding: 0.5rem $gutter;
+
+  p {
+    margin: 0;
+    font-weight: $lightWeight;
     text-align: center;
-    line-height: $leading;
-    a {color: $greyColor;}
-}// end footer
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+  }
+
+  a {
+    color: #b983ff; // lilac links
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}

@@ -1,191 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>XD-Mobile</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link
-      rel="stylesheet"
-      type="text/css"
-      media="screen"
-      href="css/styles.min.css"
-    />
+<head>
+    <title>X-Mobile | Online Phone Store</title>
+    <meta name="description" content="X-Mobile Online Store for Smartphones, Accessories, and Plans">
+    <meta name="author" content="Matt">
 
-    <!-- Google Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;500&display=swap"
-      rel="stylesheet"
-    />
-  </head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <body>
-    <div id="headerWrapper">
-      <header>
-        <a href="index.html"
-          ><img
-            src="images/logo1x.png"
-            alt="logo"
-            width="75"
-            height="30"
-            srcset="
-              images/logo1x.png 1x,
-              images/logo2x.png 2x,
-              images/logo3x.png 3x
-            "
-        /></a>
-        <span>XD-Mobile</span>
-        <nav id="primaryNav">
-          <button></button>
-          <ul>
-            <li><a href="#">Clients</a></li>
-            <li><a href="#">Services</a></li>
-            <li class="active"><a href="#">Deals</a></li>
-            <li><a href="#">Our Team</a></li>
-            <li><a href="#">Contact</a></li>
-          </ul>
-        </nav>
-      </header>
-    </div>
-    <!-- end header wrapper -->
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;500;700&family=Pacifico&display=swap" rel="stylesheet">
 
-    <div id="mainWrapper">
-      <main>
-        <h1>Best Practices</h1>
+    <!-- Styles -->
+    <link href="css/stylesmin.css" rel="stylesheet">
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+</head>
+<body>
+    
+<!-- Header -->
+<div id="headerWrapper">
+    <header>
+        <figure class="logo">
+            <img src="images/logo-1x.png" alt="X-Mobile logo" width="150" height="150"
+            srcset="images/logo-1x.png 1x, images/logo-2x.png 2x, images/logo-3x.png 3x">
+        </figure>
+        <h1>X-Mobile</h1>
+    </header>
+</div>
+
+<!-- Navigation -->
+<div id="navWrapper">
+    <nav>
+        <button id="hamburgerButton">&#9776;</button>
+        <ul id="primaryNav">
+            <li class="active"><a href="#">Home</a></li>
+            <li><a href="#">Phones</a></li>
+            <li><a href="#">Plans</a></li>
+            <li><a href="#">Accessories</a></li>
+            <li><a href="#">Support</a></li>
+        </ul>
+    </nav>
+</div>
+
+<!-- Main Content -->
+<div id="mainWrapper">
+    <main>
+        <h1>Our Plans & Devices</h1>
+
+        <!-- Row 1: 5 product cards -->
         <div class="row">
-          <div class="column small-12 med-4 lrg-3">
-            <section class="line round shadow">
-              <img
-                src="images/Iphone.webp"
-                alt="iPhone 16"
-                width="400"
-                height="265"
-              />
-              <p>
-                Get the new iPhone 16 on us when you start a new family plan!
-              </p>
-            </section>
-          </div>
-          <!--end column-->
-          <div class="column small-12 med-8 lrg-3">
-            <section class="line round shadow">
-            <p>
-              Distinctively orchestrate covalent vortals and front-end
-              e-services. Holisticly engage clicks-and-mortar web services
-              without installed base process improvements. Quickly fabricate
-              team driven convergence rather than orthogonal.
-            </p>
-          </section>
-          </div>
-          <!--end column-->
-          <div class="column small-12 med-6 lrg-3">
-            <section class="line round shadow">
-              <img
-                src="images/phonecall.webp"
-                alt="woman calling on a phone"
-                width="300"
-                height="450"
-              />
-              <p>Unlimited Calling wherever you go!</p>
-            </section>
-          </div>
-          <!--end column-->
-          <div class="column small-12 med-6 lrg-3">
-            <section class="line round shadow">
-            <img
-              src="images/holdingphone.webp"
-              alt="Woman holing a phone in a parking garage"
-              width="300"
-              height="420"
-            />
-            <p>Travel with no worries with our new Global Plan!</p>
-          </section>
-          </div>
-          <!--end column-->
+            <div class="column small-12 medium-6 large-2">
+                <section class="shadow round fill card">
+                    <img src="images/phone1.webp" alt="Smartphone Model 1" width="300" height="300">
+                    <h2>X-Mobile Pro Max</h2>
+                    <p>Flagship performance with stunning display and all-day battery life.</p>
+                </section>
+            </div>
+            <div class="column small-12 medium-6 large-2">
+                <section class="shadow round fill card">
+                    <img src="images/phone2.webp" alt="Smartphone Model 2" width="300" height="300">
+                    <h2>X-Mobile Lite</h2>
+                    <p>Sleek design and reliable performance at an affordable price.</p>
+                </section>
+            </div>
+            <div class="column small-12 medium-6 large-2">
+                <section class="shadow round fill card">
+                    <img src="images/phone3.webp" alt="Smartphone Model 3" width="300" height="300">
+                    <h2>X-Mobile Flex</h2>
+                    <p>Innovative foldable smartphone that adapts to your lifestyle.</p>
+                </section>
+            </div>
+            <div class="column small-12 medium-6 large-2">
+                <section class="shadow round fill card">
+                    <img src="images/phone4.webp" alt="Smartphone Model 4" width="300" height="300">
+                    <h2>X-Mobile Gamer</h2>
+                    <p>Optimized for speed, graphics, and immersive sound for gaming.</p>
+                </section>
+            </div>
+            <div class="column small-12 medium-6 large-2">
+                <section class="shadow round fill card">
+                    <img src="images/phone5.webp" alt="Smartphone Model 5" width="300" height="300">
+                    <h2>X-Mobile Mini</h2>
+                    <p>Compact size with powerful features, perfect for everyday use.</p>
+                </section>
+            </div>
         </div>
-        <!--end row-->
-        <div class="row">
-          <div class="column small-6 med-5 lrg-6">
-            <p>
-              Distinctively orchestrate covalent vortals and front-end
-              e-services. Holisticly engage clicks-and-mortar web services
-              without installed base process improvements. Quickly fabricate
-              team driven convergence rather than orthogonal.
-            </p>
-          </div>
-          <!--end column-->
-          <div class="column small-6 med-4 lrg-3">
-            <section class="line round fill">
-              <p>
-                Distinctively orchestrate covalent vortals and front-end
-                e-services. Holisticly engage clicks-and-mortar web services
-                without installed base process improvements. Quickly fabricate
-                team driven convergence rather than orthogonal.
-              </p>
-            </section>
-          </div>
-          <!--end column-->
-          <div class="column small-12 med-6 lrg-3">
-            <section class="line round fill">
-            <img
-              src="images/samsung.webp"
-              alt="Samsung Galazy Z Fold"
-              width="300"
-              height="301"
-            />
-            <p>
-              The nex Samsung Galaxy Z Fold for up to $1000 off with eligible
-              trade-in!
-            </p>
-          </section>
-          </div>
-          <!--end column-->
-        </div>
-        <!--end row-->
-        <div class="fillcolor round row">
-          <div class="column small-12 med-6 lrg-6">
-            <img
-              src="images/holdingphone.webp"
-              alt="Woman holing a phone in a parking garage"
-              width="300"
-              height="420"
-            />
-            <p>Travel with no worries with our new Global Plan!</p>
-          </div>
-          <!--end column-->
-          <div class="column small-6 med-6 lrg-6">
-            <p>
-              Distinctively orchestrate covalent vortals and front-end
-              e-services. Holisticly engage clicks-and-mortar web services
-              without installed base process improvements. Quickly fabricate
-              team driven convergence rather than orthogonal.
-            </p>
-          </div>
-          <!--end column-->
-          <div class="column small-12 ">
-            <p>
-              Distinctively orchestrate covalent vortals and front-end
-              e-services. Holisticly engage clicks-and-mortar web services
-              without installed base process improvements. Quickly fabricate
-              team driven convergence rather than orthogonal.
-            </p>
-          </div>
-          <!--end column-->
-        </div>
-        <!--end row-->
-      </main>
-    </div>
-    <!-- end main wrapper -->
 
-    <div id="footerWrapper">
-      <footer>
-        <p>
-          Copyright &copy; 2024 &bull; Nolan Carroll
-        </p>
-      </footer>
-    </div>
-    <!-- end footer wrapper -->
-    <script src="js/scripts.js" type="module"></script>
-  </body>
+        <!-- Row 2: Text-only with background color -->
+        <div class="row fill round shadow">
+            <div class="column small-12 medium-4">
+                <p><strong>Basic Plan</strong><br>Affordable monthly plan with unlimited talk and text.</p>
+            </div>
+            <div class="column small-12 medium-4">
+                <p><strong>Plus Plan</strong><br>Includes 10GB of high-speed data and hotspot access.</p>
+            </div>
+            <div class="column small-12 medium-4">
+                <p><strong>Premium Plan</strong><br>Unlimited high-speed data with international roaming.</p>
+            </div>
+        </div>
+
+        <!-- Row 3: Text-only 25/75 split -->
+        <div class="row">
+            <div class="column small-12 medium-3">
+                <p><strong>Accessories</strong></p>
+            </div>
+            <div class="column small-12 medium-9">
+                <p>Enhance your experience with X-Mobile wireless earbuds, chargers, and protective cases — all designed to keep you connected and protected.</p>
+            </div>
+        </div>
+    </main>
+</div>
+
+<!-- Footer -->
+<div id="footerWrapper">
+    <footer>
+        <p>&copy; <span id="year">2025</span> &bull; Matt Rushforth</p>
+    </footer>
+</div>
+
+<script src="js/scripts.js"></script>
+</body>
 </html>

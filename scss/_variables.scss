@@ -1,11 +1,12 @@
-$primaryColor: #ff7d26; 
-$secondaryColor: #136978;
-$accentColor: #065c54;
-$greyColor: #ece9e9;
+$primaryColor: #6a4bc9;       // main purple brand color
+$secondaryColor: #4f35a8;     // deeper purple for accents/nav
+$fontColor: #2a2a2a;          // dark gray for readable body text
+$menuColor: #b983ff;          // lilac accent for menus/hover
+$highlightColor: #e3d7ff;     // soft lavender background (optional extra)
 
-$defaultFont:'Spline Sans', sans-serif;
+$defaultFont: 'Poppins', sans-serif; // clean, modern retail font
 $lightWeight: 300;
 $normalWeight: 500;
-$leading: 150%;
+$boldWeight: 700;
 
-$gutter: 10px;
+$gutter: 16px;

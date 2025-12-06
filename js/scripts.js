@@ -1,7 +1,14 @@
-const btnElement =document.querySelector('#primaryNav > button');
-const navElement =document.querySelector('#primaryNav > ul');
+//inject current year in footer
+const variableOne = new Date();
+document.querySelector('#year').textContent = variableOne.getFullYear();
 
-btnElement.addEventListener("click", () => {
-    btnElement.classList.toggle("open");
-    navElement.classList.toggle("open");
-  });
+
+//new stuff here
+
+function toggleMenu(){
+    document.getElementById("primaryNav").classList.toggle("open");
+}
+
+const x = document.getElementById("hamburgerButton")
+
+x.onclick = toggleMenu;
